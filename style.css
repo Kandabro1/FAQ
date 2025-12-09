@@ -1,0 +1,136 @@
+/* --- Styles Généraux et Réinitialisation --- */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #f8f8f8;
+    padding: 70px 0;
+    margin: 0;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --- Conteneur Principal (Styles de Base pour Mobile < 640px) --- */
+
+.faq-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px 30px;
+    background-color: #ffffff;
+    border: 1px solid #eef1f8;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Titres Principaux (Gardent le Centrage) --- */
+
+.faq-container h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    color: #212529;
+}
+
+.faq-container p.subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #6c757d;
+    margin-bottom: 40px;
+}
+
+/* --- Contenu des Questions (Décalage à Droite Appliqué) --- */
+
+.faq-container h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    margin-left: 40px; /* DÉCALAGE */
+}
+
+.faq-container p {
+    margin-bottom: 15px;
+    margin-left: 40px; /* DÉCALAGE */
+}
+
+/* --- Listes et Séparateur (Décalage à Droite Appliqué) --- */
+
+ol {
+    margin-left: calc(20px + 40px); /* DÉCALAGE (20px est l'indentation de la liste numérotée) */
+    padding-left: 0;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+ol li {
+    margin-bottom: 8px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e0e0e0;
+    margin: 40px 0;
+    margin-left: 40px; /* DÉCALAGE */
+}
+
+ul {
+    padding-left: 0;
+    margin-top: 15px;
+    margin-bottom: 25px;
+    margin-left: 40px; /* DÉCALAGE */
+}
+
+ul li {
+    margin-bottom: 12px;
+}
+
+ul li strong {
+    font-weight: 600;
+}
+
+/* --- Responsive 640px et plus (Tablette) --- */
+
+@media (min-width: 640px) {
+    .faq-container {
+        max-width: 700px;
+        padding: 40px 40px;
+    }
+    .faq-container h1 {
+        font-size: 2.2rem;
+    }
+}
+
+/* --- Responsive 1024px et plus (Ordinateur Portable) --- */
+
+@media (min-width: 1024px) {
+    .faq-container {
+        max-width: 800px;
+        padding: 40px 60px;
+    }
+    .faq-container h1 {
+        font-size: 2.5rem;
+    }
+    .faq-container h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* --- Responsive 1280px et plus (Grand Écran) --- */
+
+@media (min-width: 1280px) {
+    .faq-container {
+        max-width: 900px;
+    }
+}
